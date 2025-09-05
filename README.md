@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/khaihuynhvn-mcp-server-agent-comm-badge.png)](https://mseep.ai/app/khaihuynhvn-mcp-server-agent-comm)
+
 ﻿# Agent Communication System
 
 A sophisticated multi-agent communication framework that enables seamless collaboration between AI agents through MCP (Model Context Protocol) tools, with support for real-time message routing, admin control, and dual-language operation.
